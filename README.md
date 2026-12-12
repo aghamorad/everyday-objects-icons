@@ -1,10 +1,16 @@
-![Everyday Objects, 41 skeuomorphic macOS folder icons. The cover shows color swatches, a brass robot, a torn kraft envelope, a cloth notebook, and a vinyl record.](cover.jpg)
+![Everyday Objects, 65 skeuomorphic macOS folder icons. The cover shows color swatches, a brass robot, a torn kraft envelope, an Obsidian notebook with a glass crystal charm, and a vinyl record.](cover.jpg)
 
-[Browse the collection](#the-collection) · [Transparent PNGs](icons/) · [macOS ICNS files](macOS/)
+[Morad’s Documents](#morads-documents) · [Original collection](#original-collection) · [Transparent PNGs](icons/) · [macOS ICNS files](macOS/)
 
-## The collection
+## Morad’s Documents
 
-![Labeled catalog of all 41 Everyday Objects icons](preview.jpg)
+24 additions for writing, design, archival records, and everyday paperwork. The Obsidian Crystal Notebook models the app’s mark as a real glass charm.
+
+![Labeled gallery of the 24 additions, including the Obsidian Crystal Notebook](morads-documents.jpg)
+
+## Original collection
+
+![Labeled gallery of the original 41 Everyday Objects icons](preview.jpg)
 
 ## Use the icons
 
