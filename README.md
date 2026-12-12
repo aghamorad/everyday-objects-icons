@@ -1,6 +1,12 @@
-![Everyday Objects, 65 skeuomorphic macOS folder icons. The cover shows color swatches, a brass robot, a torn kraft envelope, an Obsidian notebook with a glass crystal charm, and a vinyl record.](cover.jpg)
+![Everyday Objects, 76 skeuomorphic macOS folder icons. The cover shows color swatches, a brass robot, a brick-red Benign Monster Press book, an Obsidian notebook with a glass crystal charm, and a vinyl record.](cover.jpg)
 
-[Morad’s Documents](#morads-documents) · [Original collection](#original-collection) · [Transparent PNGs](icons/) · [macOS ICNS files](macOS/)
+[Everyday Essentials](#everyday-essentials) · [Morad’s Documents](#morads-documents) · [Original collection](#original-collection) · [Transparent PNGs](icons/) · [macOS ICNS files](macOS/)
+
+## Everyday Essentials
+
+Ten icons for common folders, plus a clothbound Benign Monster Press book stamped with the publisher’s original octopus mark.
+
+![Labeled gallery of the 11 Everyday Essentials icons](everyday-essentials.jpg)
 
 ## Morad’s Documents
 
