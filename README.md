@@ -1,25 +1,47 @@
-![Everyday Objects, 76 skeuomorphic macOS folder icons. The cover shows color swatches, a brass robot, a brick-red Benign Monster Press book, an Obsidian notebook with a glass crystal charm, and a vinyl record.](cover.jpg)
+# Morad’s Icon Collection
 
-[Everyday Essentials](#everyday-essentials) · [Morad’s Documents](#morads-documents) · [Original collection](#original-collection) · [Transparent PNGs](icons/) · [macOS ICNS files](macOS/)
+**Four packs. 215 icons and color variants.** Handmade-looking desktop objects, saturated fabrics and paper, 32-pixel graphics, and bold cut-paper silhouettes. Download a whole pack or browse its gallery first.
 
-## Everyday Essentials
+![Four icon editions shown side by side: tactile objects, a brighter recolor, pixel art, and primary-color cutouts](previews/collection.jpg)
 
-Ten icons for common folders, plus a clothbound Benign Monster Press book stamped with the publisher’s original octopus mark.
+| Pack | What’s in it | Preview | Download |
+| --- | --- | --- | --- |
+| **Everyday Objects** | 76 tactile icons: clothbound books, folders, film equipment, and ordinary desk things. Transparent PNG and macOS ICNS. | [Galleries](#everyday-objects) | [ZIP with PNG and ICNS](https://github.com/aghamorad/everyday-objects-icons/archive/b3386b01e77fa030bf3e3b213757bc334c545cf3.zip) |
+| **Everyday Objects: Color Edition** | The same 76 designs in a brighter palette. Denim blue clapperboards, jade covers, plum notebooks, warmer paper. Transparent PNG. | [Full gallery](previews/everyday-color.jpg) · [Before/after](previews/color-comparison.jpg) | [PNG ZIP](https://github.com/aghamorad/everyday-objects-icons/releases/download/icon-collection-v1/Everyday-Objects-Color-Edition.zip) |
+| **Mac Pixel Icons** | 59 folders, app badges, and drives on a 32-pixel grid. Clean stair-step edges and no smoothing. SVG, PNG, and IconJar. | [Labeled gallery](previews/mac-pixel.png) · [Browse files](packs/mac-pixel/) | [Pack ZIP](https://github.com/aghamorad/everyday-objects-icons/releases/download/icon-collection-v1/Mac-Pixel-Icons.zip) |
+| **Media Cutouts** | Four high-contrast cut-paper icons for Books, Audiobooks, Movies and TV, and Photos. Transparent PNG. | [Gallery](previews/media-cutouts.jpg) · [Browse files](packs/media-cutouts/) | [PNG ZIP](https://github.com/aghamorad/everyday-objects-icons/releases/download/icon-collection-v1/Media-Cutouts.zip) |
 
-![Labeled gallery of the 11 Everyday Essentials icons](everyday-essentials.jpg)
+## Everyday Objects
 
-## Morad’s Documents
+The original has not moved: [transparent PNGs](icons/) and [macOS ICNS](macOS/).
 
-24 additions for writing, design, archival records, and everyday paperwork. The Obsidian Crystal Notebook models the app’s mark as a real glass charm.
+<details>
+<summary>Everyday Essentials · 11 icons</summary>
 
-![Labeled gallery of the 24 additions, including the Obsidian Crystal Notebook](morads-documents.jpg)
+![Everyday Essentials, 11 labeled icons](everyday-essentials.jpg)
 
-## Original collection
+</details>
 
-![Labeled gallery of the original 41 Everyday Objects icons](preview.jpg)
+<details>
+<summary>Morad’s Documents · 24 icons</summary>
 
-## Use the icons
+![Morad’s Documents, 24 labeled icons](morads-documents.jpg)
 
-**Finder.** Open a PNG in Preview, press **Command+A**, then **Command+C**. Select a folder in Finder and press **Command+I**. Click the small folder icon at the top of the Info window and press **Command+V**.
+</details>
 
-**IconJar.** Import the PNG files in the [icons folder](icons/). Each image is 1024 × 1024 with a transparent background. The [ICNS versions](macOS/) include standard and Retina representations from 16 to 512 points.
+<details>
+<summary>Original collection · 41 icons</summary>
+
+![Original Everyday Objects, 41 labeled icons](preview.jpg)
+
+</details>
+
+## Using the packs
+
+**Finder:** Open a PNG in Preview and press **Command+A**, then **Command+C**. Select a folder in Finder and open **Get Info** with **Command+I**. Select the small icon in the top-left corner and paste.
+
+**IconJar:** Unzip the pack. For Mac Pixel Icons, open the included `.iconjar` package. For the other packs, drag the extracted PNGs into IconJar to make a set.
+
+**Design apps:** Use the transparent PNGs as-is. For Mac Pixel Icons, the SVGs are editable, and the PNGs are exported without smoothing.
+
+App names identify what inspired an icon. These are independent designs, not official brand assets.

@@ -1,0 +1,356 @@
+[
+  {
+    "name": "Documents",
+    "group": "Folders",
+    "svg": "SVG/Folders/Documents.svg",
+    "png": "PNG/Folders/Documents.png"
+  },
+  {
+    "name": "Downloads",
+    "group": "Folders",
+    "svg": "SVG/Folders/Downloads.svg",
+    "png": "PNG/Folders/Downloads.png"
+  },
+  {
+    "name": "Projects",
+    "group": "Folders",
+    "svg": "SVG/Folders/Projects.svg",
+    "png": "PNG/Folders/Projects.png"
+  },
+  {
+    "name": "Academia",
+    "group": "Folders",
+    "svg": "SVG/Folders/Academia.svg",
+    "png": "PNG/Folders/Academia.png"
+  },
+  {
+    "name": "Work",
+    "group": "Folders",
+    "svg": "SVG/Folders/Work.svg",
+    "png": "PNG/Folders/Work.png"
+  },
+  {
+    "name": "Apps",
+    "group": "Folders",
+    "svg": "SVG/Folders/Apps.svg",
+    "png": "PNG/Folders/Apps.png"
+  },
+  {
+    "name": "Graphic Design",
+    "group": "Folders",
+    "svg": "SVG/Folders/Graphic Design.svg",
+    "png": "PNG/Folders/Graphic Design.png"
+  },
+  {
+    "name": "Movies Made",
+    "group": "Folders",
+    "svg": "SVG/Folders/Movies Made.svg",
+    "png": "PNG/Folders/Movies Made.png"
+  },
+  {
+    "name": "Movies",
+    "group": "Folders",
+    "svg": "SVG/Folders/Movies.svg",
+    "png": "PNG/Folders/Movies.png"
+  },
+  {
+    "name": "Television",
+    "group": "Folders",
+    "svg": "SVG/Folders/Television.svg",
+    "png": "PNG/Folders/Television.png"
+  },
+  {
+    "name": "Theater",
+    "group": "Folders",
+    "svg": "SVG/Folders/Theater.svg",
+    "png": "PNG/Folders/Theater.png"
+  },
+  {
+    "name": "Books",
+    "group": "Folders",
+    "svg": "SVG/Folders/Books.svg",
+    "png": "PNG/Folders/Books.png"
+  },
+  {
+    "name": "Audiobooks",
+    "group": "Folders",
+    "svg": "SVG/Folders/Audiobooks.svg",
+    "png": "PNG/Folders/Audiobooks.png"
+  },
+  {
+    "name": "Music",
+    "group": "Folders",
+    "svg": "SVG/Folders/Music.svg",
+    "png": "PNG/Folders/Music.png"
+  },
+  {
+    "name": "Photos",
+    "group": "Folders",
+    "svg": "SVG/Folders/Photos.svg",
+    "png": "PNG/Folders/Photos.png"
+  },
+  {
+    "name": "Writing",
+    "group": "Folders",
+    "svg": "SVG/Folders/Writing.svg",
+    "png": "PNG/Folders/Writing.png"
+  },
+  {
+    "name": "Archives",
+    "group": "Folders",
+    "svg": "SVG/Folders/Archives.svg",
+    "png": "PNG/Folders/Archives.png"
+  },
+  {
+    "name": "Backups",
+    "group": "Folders",
+    "svg": "SVG/Folders/Backups.svg",
+    "png": "PNG/Folders/Backups.png"
+  },
+  {
+    "name": "Notes",
+    "group": "Folders",
+    "svg": "SVG/Folders/Notes.svg",
+    "png": "PNG/Folders/Notes.png"
+  },
+  {
+    "name": "Desktop",
+    "group": "Folders",
+    "svg": "SVG/Folders/Desktop.svg",
+    "png": "PNG/Folders/Desktop.png"
+  },
+  {
+    "name": "Favorites",
+    "group": "Folders",
+    "svg": "SVG/Folders/Favorites.svg",
+    "png": "PNG/Folders/Favorites.png"
+  },
+  {
+    "name": "Finder",
+    "group": "Apps",
+    "svg": "SVG/Apps/Finder.svg",
+    "png": "PNG/Apps/Finder.png"
+  },
+  {
+    "name": "Safari",
+    "group": "Apps",
+    "svg": "SVG/Apps/Safari.svg",
+    "png": "PNG/Apps/Safari.png"
+  },
+  {
+    "name": "Google Chrome",
+    "group": "Apps",
+    "svg": "SVG/Apps/Google Chrome.svg",
+    "png": "PNG/Apps/Google Chrome.png"
+  },
+  {
+    "name": "IconJar",
+    "group": "Apps",
+    "svg": "SVG/Apps/IconJar.svg",
+    "png": "PNG/Apps/IconJar.png"
+  },
+  {
+    "name": "Photoshop",
+    "group": "Apps",
+    "svg": "SVG/Apps/Photoshop.svg",
+    "png": "PNG/Apps/Photoshop.png"
+  },
+  {
+    "name": "InDesign",
+    "group": "Apps",
+    "svg": "SVG/Apps/InDesign.svg",
+    "png": "PNG/Apps/InDesign.png"
+  },
+  {
+    "name": "Blender",
+    "group": "Apps",
+    "svg": "SVG/Apps/Blender.svg",
+    "png": "PNG/Apps/Blender.png"
+  },
+  {
+    "name": "DaVinci Resolve",
+    "group": "Apps",
+    "svg": "SVG/Apps/DaVinci Resolve.svg",
+    "png": "PNG/Apps/DaVinci Resolve.png"
+  },
+  {
+    "name": "Final Draft",
+    "group": "Apps",
+    "svg": "SVG/Apps/Final Draft.svg",
+    "png": "PNG/Apps/Final Draft.png"
+  },
+  {
+    "name": "IINA",
+    "group": "Apps",
+    "svg": "SVG/Apps/IINA.svg",
+    "png": "PNG/Apps/IINA.png"
+  },
+  {
+    "name": "VLC",
+    "group": "Apps",
+    "svg": "SVG/Apps/VLC.svg",
+    "png": "PNG/Apps/VLC.png"
+  },
+  {
+    "name": "HandBrake",
+    "group": "Apps",
+    "svg": "SVG/Apps/HandBrake.svg",
+    "png": "PNG/Apps/HandBrake.png"
+  },
+  {
+    "name": "GarageBand",
+    "group": "Apps",
+    "svg": "SVG/Apps/GarageBand.svg",
+    "png": "PNG/Apps/GarageBand.png"
+  },
+  {
+    "name": "Obsidian",
+    "group": "Apps",
+    "svg": "SVG/Apps/Obsidian.svg",
+    "png": "PNG/Apps/Obsidian.png"
+  },
+  {
+    "name": "Zotero",
+    "group": "Apps",
+    "svg": "SVG/Apps/Zotero.svg",
+    "png": "PNG/Apps/Zotero.png"
+  },
+  {
+    "name": "Calibre",
+    "group": "Apps",
+    "svg": "SVG/Apps/Calibre.svg",
+    "png": "PNG/Apps/Calibre.png"
+  },
+  {
+    "name": "Word",
+    "group": "Apps",
+    "svg": "SVG/Apps/Word.svg",
+    "png": "PNG/Apps/Word.png"
+  },
+  {
+    "name": "Excel",
+    "group": "Apps",
+    "svg": "SVG/Apps/Excel.svg",
+    "png": "PNG/Apps/Excel.png"
+  },
+  {
+    "name": "Xcode",
+    "group": "Apps",
+    "svg": "SVG/Apps/Xcode.svg",
+    "png": "PNG/Apps/Xcode.png"
+  },
+  {
+    "name": "Unity",
+    "group": "Apps",
+    "svg": "SVG/Apps/Unity.svg",
+    "png": "PNG/Apps/Unity.png"
+  },
+  {
+    "name": "Terminal",
+    "group": "Apps",
+    "svg": "SVG/Apps/Terminal.svg",
+    "png": "PNG/Apps/Terminal.png"
+  },
+  {
+    "name": "ChatGPT",
+    "group": "Apps",
+    "svg": "SVG/Apps/ChatGPT.svg",
+    "png": "PNG/Apps/ChatGPT.png"
+  },
+  {
+    "name": "Gemini",
+    "group": "Apps",
+    "svg": "SVG/Apps/Gemini.svg",
+    "png": "PNG/Apps/Gemini.png"
+  },
+  {
+    "name": "Hermes",
+    "group": "Apps",
+    "svg": "SVG/Apps/Hermes.svg",
+    "png": "PNG/Apps/Hermes.png"
+  },
+  {
+    "name": "Local Models",
+    "group": "Apps",
+    "svg": "SVG/Apps/Local Models.svg",
+    "png": "PNG/Apps/Local Models.png"
+  },
+  {
+    "name": "Happ",
+    "group": "Apps",
+    "svg": "SVG/Apps/Happ.svg",
+    "png": "PNG/Apps/Happ.png"
+  },
+  {
+    "name": "Shadowrocket",
+    "group": "Apps",
+    "svg": "SVG/Apps/Shadowrocket.svg",
+    "png": "PNG/Apps/Shadowrocket.png"
+  },
+  {
+    "name": "Windscribe",
+    "group": "Apps",
+    "svg": "SVG/Apps/Windscribe.svg",
+    "png": "PNG/Apps/Windscribe.png"
+  },
+  {
+    "name": "ZLT X28",
+    "group": "Apps",
+    "svg": "SVG/Apps/ZLT X28.svg",
+    "png": "PNG/Apps/ZLT X28.png"
+  },
+  {
+    "name": "Telegram",
+    "group": "Apps",
+    "svg": "SVG/Apps/Telegram.svg",
+    "png": "PNG/Apps/Telegram.png"
+  },
+  {
+    "name": "WhatsApp",
+    "group": "Apps",
+    "svg": "SVG/Apps/WhatsApp.svg",
+    "png": "PNG/Apps/WhatsApp.png"
+  },
+  {
+    "name": "PS5",
+    "group": "Apps",
+    "svg": "SVG/Apps/PS5.svg",
+    "png": "PNG/Apps/PS5.png"
+  },
+  {
+    "name": "External Drive",
+    "group": "Devices",
+    "svg": "SVG/Devices/External Drive.svg",
+    "png": "PNG/Devices/External Drive.png"
+  },
+  {
+    "name": "Macintosh HD",
+    "group": "Devices",
+    "svg": "SVG/Devices/Macintosh HD.svg",
+    "png": "PNG/Devices/Macintosh HD.png"
+  },
+  {
+    "name": "Memory Card",
+    "group": "Devices",
+    "svg": "SVG/Devices/Memory Card.svg",
+    "png": "PNG/Devices/Memory Card.png"
+  },
+  {
+    "name": "Network Drive",
+    "group": "Devices",
+    "svg": "SVG/Devices/Network Drive.svg",
+    "png": "PNG/Devices/Network Drive.png"
+  },
+  {
+    "name": "Cloud Storage",
+    "group": "Devices",
+    "svg": "SVG/Devices/Cloud Storage.svg",
+    "png": "PNG/Devices/Cloud Storage.png"
+  },
+  {
+    "name": "Encrypted Drive",
+    "group": "Devices",
+    "svg": "SVG/Devices/Encrypted Drive.svg",
+    "png": "PNG/Devices/Encrypted Drive.png"
+  }
+]
