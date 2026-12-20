@@ -1,0 +1,1437 @@
+[
+  {
+    "name": "AI Skills",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/AI Skills.png",
+    "sha256": "9f67aa3fed0e8f5559d33d4d7d3d902a5dd9af3f96b4fd642c93a668ebeb9b89"
+  },
+  {
+    "name": "Academia",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Academia.png",
+    "sha256": "2309ccbabf4d70a00a848a2fcf115dae98ce0917f53640c7c42a52e607114e9f"
+  },
+  {
+    "name": "Administrative",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Administrative.png",
+    "sha256": "510204242227cb72a8b2720283b3d1b756e8b85d013db6f8e9308e3458f0895c"
+  },
+  {
+    "name": "Applications",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Applications.png",
+    "sha256": "3807e1be9b8230698f31a330599f32f7b7b86bc5c153a426f5eff0a1fdc44864"
+  },
+  {
+    "name": "Archive",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Archive.png",
+    "sha256": "e9cc0b000aeef7374b8b9349b559ee1a4d8e57e6aba8ed7fd63358aad3fda7b8"
+  },
+  {
+    "name": "Art World",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Art World.png",
+    "sha256": "e14841754766119115474b6e198a51ff4a2b3091c9c1d518db12f1c9e313903c"
+  },
+  {
+    "name": "Articles and Papers",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Articles and Papers.png",
+    "sha256": "c4251de95c46106a9c90f6178a5f55aa19034b25367f0cb7a797ab24a7c86c3b"
+  },
+  {
+    "name": "Audio and Voice Notes",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Audio and Voice Notes.png",
+    "sha256": "8732bc1a1385bc65d686f1e063a566d1d08bb9864b0e880200de364bf28d3122"
+  },
+  {
+    "name": "Audiobooks",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Audiobooks.png",
+    "sha256": "8a6a570a3a536b5d59f574e294d0cc5ae6b373244dfd1e839bc94b9a002571d1"
+  },
+  {
+    "name": "Backups",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Backups.png",
+    "sha256": "563954ad50cb4b912d910e9c3f52a6691f77d6f986822011df21af6eed6c1fa9"
+  },
+  {
+    "name": "Banking and Investments",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Banking and Investments.png",
+    "sha256": "cb449acc1bb4864ebf7ae17ee7fe04f6dd005ffadafb2dd4ded51066ce3483c5"
+  },
+  {
+    "name": "BeatSaver",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/BeatSaver.png",
+    "sha256": "2f507263f1908209b5ba4c7b6bfb0a0e17eb1ebefffa6da8151103e2277439fb"
+  },
+  {
+    "name": "Benign Monster Press",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Benign Monster Press.png",
+    "sha256": "0054879f3be569bc94dd3b78926e8b47a758adadd06509ed2b8382e7a9fe0492"
+  },
+  {
+    "name": "Books",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Books.png",
+    "sha256": "c7639b79d3691f96da7018a542670d85aad78a56d2e285227f6c133ae217a9c4"
+  },
+  {
+    "name": "C3PO",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/C3PO.png",
+    "sha256": "f59d41a63c99a4fee6cee2aa0f65b21f726aba0cca28b8fed4777af7315d781d"
+  },
+  {
+    "name": "CV",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/CV.png",
+    "sha256": "54bcddc3312f139d79d06a47dc612504245a472275806d55b6d1a5ef7ee6fd00"
+  },
+  {
+    "name": "Comics",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Comics.png",
+    "sha256": "299461ec52d08307b9e63a9c7db3986c6b841e205a1788e0163ddd5acb157baa"
+  },
+  {
+    "name": "Contacts Backups",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Contacts Backups.png",
+    "sha256": "97671495f9c9131b6334a0ddde29b65195c27e385bc8e980db29740cd39ceba4"
+  },
+  {
+    "name": "Cross-Institution Verification",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Cross-Institution Verification.png",
+    "sha256": "992c4255bef489f2bf9cd89991e22c5082bd8a002ffda099b5a70d7ae751e5fe"
+  },
+  {
+    "name": "Decals",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Decals.png",
+    "sha256": "ffbe6d0df61868cbdb0e79a58f6fcef27cff0f1560e34d145826640d1f5eadb4"
+  },
+  {
+    "name": "Desktop",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Desktop.png",
+    "sha256": "b1e00c0c9cf938e897014055af80fc550a776789484d92a8c3a75b38a129aecb"
+  },
+  {
+    "name": "Documents",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Documents.png",
+    "sha256": "6b24e1a5056de129455bc8b581e39727aa75c2e53ade80d50ab82353f2478c59"
+  },
+  {
+    "name": "Downloads",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Downloads.png",
+    "sha256": "99b73b55d72126be7a630cfa91d6e83b6dba5cde89b97d97070cb968cb911724"
+  },
+  {
+    "name": "Drama",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Drama.png",
+    "sha256": "5ec94c55ea90a42ba0c55ec134784a2dd963389aa787a72d8b6928be7687886f"
+  },
+  {
+    "name": "Education and Degree Verification",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Education and Degree Verification.png",
+    "sha256": "637989f3a06e9e9dda07e605016cb40ec3078a02016a922acdd80f5373f650cf"
+  },
+  {
+    "name": "Family and Legal Records",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Family and Legal Records.png",
+    "sha256": "69ee25c534bbdbab2893469b4ccf416446cbf9e92fbdc9712408241782ed2c05"
+  },
+  {
+    "name": "Favorite Screenshots",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Favorite Screenshots.png",
+    "sha256": "cc56b8fe2b30691d5793d10c3cea6f04e213f441cc57bfdb07b6db2afdfe1698"
+  },
+  {
+    "name": "Film Projects",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Film Projects.png",
+    "sha256": "7bc4be5a7b0333493e4e342b4e3957e4c340bb77fa759b7f424bd99d8e738f5c"
+  },
+  {
+    "name": "Fonts",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Fonts.png",
+    "sha256": "2059940342c1d58d1f5889a91b98205a983b38e17af0113561abb9597027b127"
+  },
+  {
+    "name": "Graphic Designs",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Graphic Designs.png",
+    "sha256": "8577ad21d792456a7e4629139857cc54834ccac28c83195b4be93089e61a8430"
+  },
+  {
+    "name": "Home",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Home.png",
+    "sha256": "aea2a6f6023c9c86752c69aca53210d5ae2b8a19bc80ed1e5c63daa1e7cb9eb4"
+  },
+  {
+    "name": "Housing and Property",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Housing and Property.png",
+    "sha256": "ba7c3f62495772ad96010a5d328a91e0af58256e51f537238a29eae42f6b3941"
+  },
+  {
+    "name": "Identity and Immigration",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Identity and Immigration.png",
+    "sha256": "245fbc5053a3c7596b52123ed35029fc4782bce46101ac2aa0ed65a9913ba410"
+  },
+  {
+    "name": "Iranian Securities",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Iranian Securities.png",
+    "sha256": "6561559e93551ae3e60a7cc2ba1ebef70093b1fee1e5875e789be9cca378699b"
+  },
+  {
+    "name": "Local Models",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Local Models.png",
+    "sha256": "c8e05b70b1727b3af6969968d7862c942dcc7ad2539a6c0bc5367f7191a3f4f6"
+  },
+  {
+    "name": "Medical and Veterinary",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Medical and Veterinary.png",
+    "sha256": "8c1be411cb7d9a7951c9730a82b7465dc0d7135f775f007099d6af46ba14393f"
+  },
+  {
+    "name": "Medical",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Medical.png",
+    "sha256": "c9864cc55cd57b92e596e126fecb69417384a7911781a807e144c16a008e58a6"
+  },
+  {
+    "name": "Movie Treatments",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Movie Treatments.png",
+    "sha256": "6aa8758a8d2abffc7fabc3f1e44d14467fc5dd43ff83f0b6aa8c539cfa8d543f"
+  },
+  {
+    "name": "Movies",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Movies.png",
+    "sha256": "1d457375f40a99e35aaa51fe1d5cdbc454000d12b9df0985e1a972122616da45"
+  },
+  {
+    "name": "Music",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Music.png",
+    "sha256": "63f247d909e02f0a196eae74a994e5942f8087101bcc592782a1c97a442bcc67"
+  },
+  {
+    "name": "Novels and Long Fiction",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Novels and Long Fiction.png",
+    "sha256": "957524a2524d321e9f4c9d6e0a645086d561afbe54884de85463322c5e92a458"
+  },
+  {
+    "name": "Obsidian Crystal Notebook",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Obsidian Crystal Notebook.png",
+    "sha256": "a9ec0ebca0d6dc2abedecebfd4e50a9f4f0b1dd2756a834b67c897a45e9112de"
+  },
+  {
+    "name": "Obsidian Notes",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Obsidian Notes.png",
+    "sha256": "66f7f99b26b4dbeace734c8fca55fb6d40ea6075c19d73ddd36cfcc27de7baa5"
+  },
+  {
+    "name": "Periodicals",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Periodicals.png",
+    "sha256": "fec492fc20cecab4c0fd55d02a082b768769d0447f44e45a6570bc401167e2aa"
+  },
+  {
+    "name": "Photos",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Photos.png",
+    "sha256": "40a95e11d733c07e6e18977dc249fc1c0eb9707c5b77d04989bc5f767b3857f6"
+  },
+  {
+    "name": "Plans and Design",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Plans and Design.png",
+    "sha256": "d0d6a096fba2ea8359f87cd5240cf95e579ca05ad12b35b386723ed00b365508"
+  },
+  {
+    "name": "Poetry Drafts",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Poetry Drafts.png",
+    "sha256": "3767ce6d3ba21a1df2219802824ad666b58574cca033df43975ce70842cd1163"
+  },
+  {
+    "name": "Poetry by Poets",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Poetry by Poets.png",
+    "sha256": "3fd5aa0e3a6ebca8db99fcae416296a9c368d279d726f0e0496a50df657c3c64"
+  },
+  {
+    "name": "Posters",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Posters.png",
+    "sha256": "59304ac5cd1fd4ac193cb363087ad5f968adc6f7360caa2b920a8701e6fdaf35"
+  },
+  {
+    "name": "Projects",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Projects.png",
+    "sha256": "dbedd2063aa497bacf745efa891185009299ec5dbf60e182ac2257c3e38675f5"
+  },
+  {
+    "name": "Publishing",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Publishing.png",
+    "sha256": "e6160eff9dcb2625fab47a1264902c910d0aec572c305713a8bfd11a5c2e7090"
+  },
+  {
+    "name": "Purchases and Transactions",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Purchases and Transactions.png",
+    "sha256": "e1d3992c8389111b84a3dbe3780fb2ebfff8937114f98040c945f099ba740ea7"
+  },
+  {
+    "name": "Read Next",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Read Next.png",
+    "sha256": "05da671b2238037c1bd55e0bb03ab7025f0a0b5def1b35a76c8a79837256b0b2"
+  },
+  {
+    "name": "Receipts",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Receipts.png",
+    "sha256": "7a47acb3475be025efc500a95e3e2b096315a3598a3839c6e9439ca6d97de742"
+  },
+  {
+    "name": "Rentals",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Rentals.png",
+    "sha256": "6bf9b2a853b3c877e5d977f1a3551822b1b3684ba93895302b208609704ffac8"
+  },
+  {
+    "name": "Research",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Research.png",
+    "sha256": "99d3911ff3cc7d33837ea84ca87f573b4c87c109b5ac2cd72e5aa3729d8180e1"
+  },
+  {
+    "name": "Scans",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Scans.png",
+    "sha256": "506dd910a44fae2c48a2148fb93dfa707d34deab2f72b2fc7c9a98c2d0164ee8"
+  },
+  {
+    "name": "Scratch",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Scratch.png",
+    "sha256": "b0f6f12b9fdc6181d9fb4cbc017e6e3cb4811e322a1ffcbff64e47bf9ba72e3e"
+  },
+  {
+    "name": "Screenshots",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Screenshots.png",
+    "sha256": "38b044390263feb4ff66e152259016c1dd2ce88f12ed3f3f7839569f4d356c1f"
+  },
+  {
+    "name": "Shared",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Shared.png",
+    "sha256": "4b41dbc8eaee83b38ab3b03c361834888470cdaca495feccb4ed9292cef2e782"
+  },
+  {
+    "name": "Short Fiction",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Short Fiction.png",
+    "sha256": "a092f1ca89011a6118e79412a926ba18332e85dad581b0bf60b7d3d58bbc8ed6"
+  },
+  {
+    "name": "Shortcuts",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Shortcuts.png",
+    "sha256": "966dbf39e537c9abe99e2225124f09ddcff150f12c466ef35ed05ab136aae861"
+  },
+  {
+    "name": "Solar Investment",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Solar Investment.png",
+    "sha256": "88fd001e6134a7b720853a27456b5de6de509a0b55318b1cc3f5fdfbb4dd49e9"
+  },
+  {
+    "name": "Sticker Packs",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Sticker Packs.png",
+    "sha256": "478a018b751fb6e956d329e355da490187269f4c4b3d2a2b78084c879873f90b"
+  },
+  {
+    "name": "Submissions",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Submissions.png",
+    "sha256": "d31dbd24ca2775da3678be574a6426084d66f1ab1e16b6e38a8152de71321192"
+  },
+  {
+    "name": "Syllabuses",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Syllabuses.png",
+    "sha256": "f222034c7a69e640118d07acfe80a8b639fa31db356ab5c7a0724c9c1ba0dff5"
+  },
+  {
+    "name": "TV Projects",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/TV Projects.png",
+    "sha256": "0c78cc998a3b41a1bf080c63d382d52f456d36586b42faee7a591f913d9278b1"
+  },
+  {
+    "name": "Tajrobeh Magazine",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Tajrobeh Magazine.png",
+    "sha256": "350f657c05d15b34705d59ba995b6ef07461e964a5fc9bd5e6e36c233ad0a899"
+  },
+  {
+    "name": "Taxes",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Taxes.png",
+    "sha256": "2793440ebd09feb649b7845d0440185decada5adb3826e39da6c6fc64b23ebe7"
+  },
+  {
+    "name": "To Tend To",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/To Tend To.png",
+    "sha256": "6437673df5e6ba4e7a4b4cf0d685f09148a982eff789b1231c7c5c0755cc2751"
+  },
+  {
+    "name": "Tools",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Tools.png",
+    "sha256": "c8dc6247b716b10312e951ad6b0c405ae4f3260c09195621c2426118fdb07b5d"
+  },
+  {
+    "name": "Translation",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Translation.png",
+    "sha256": "7333ab36baaa1e803d44f2ae5809ec96861a365423b34e9311f1de2d01f7ecc9"
+  },
+  {
+    "name": "Veterinary",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Veterinary.png",
+    "sha256": "8700847d7a613c34d40f4e693dec27875c32d02e1b87ea3b8bedeb6b0d19a37e"
+  },
+  {
+    "name": "Wallpapers",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Wallpapers.png",
+    "sha256": "48a261ddfc33ad5888bc1a174fcef758279f76bf30f58b19f415db94003d6a8a"
+  },
+  {
+    "name": "Web Archives and Collections",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Web Archives and Collections.png",
+    "sha256": "843c9f6306db3192f806e773fca5b182f92d0d781d503e39a518027fa0a52a5c"
+  },
+  {
+    "name": "Writing",
+    "edition": "Original",
+    "category": "Legacy",
+    "path": "PNG/Original/Writing.png",
+    "sha256": "0e754153a1b5442af24ce41afac1bf05e7164927dda832df6d0e1581fc73345f"
+  },
+  {
+    "name": "AI Skills",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/AI Skills.png",
+    "sha256": "d1a6efe84cd55d870a367b9d72cbf341e10f7e6c0244e5ca90f862f096444614"
+  },
+  {
+    "name": "Academia",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Academia.png",
+    "sha256": "b85ae172eef5b4a14cb78aba54527ded738abf1fce93ca4df01654440c80a3c6"
+  },
+  {
+    "name": "Administrative",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Administrative.png",
+    "sha256": "c2aa8d67c88756bc738f7286ed9f19bb56bdfb236778145580dfca849f9fcc2a"
+  },
+  {
+    "name": "Applications",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Applications.png",
+    "sha256": "ff5ef0ed02296fa50cd89b2c40486691149280c1794ec8a2ee014a8f9dadbaec"
+  },
+  {
+    "name": "Archive",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Archive.png",
+    "sha256": "ba616bd17a2a4e874115dcbc1759d45d46e5ea5ec85b81f6fefff95d6265efcb"
+  },
+  {
+    "name": "Art World",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Art World.png",
+    "sha256": "403eae1c2e0bfcf5e19438f806dfa348c25e9f9eca90744ed0436f038884a546"
+  },
+  {
+    "name": "Articles and Papers",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Articles and Papers.png",
+    "sha256": "ca29231d0e58b204aaef6c616f26ec0d115a0d87efb41ea899a443e756647edb"
+  },
+  {
+    "name": "Audio and Voice Notes",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Audio and Voice Notes.png",
+    "sha256": "66a57add58045424f9657a8b5b94c05768d41db6024161445794c521aede2244"
+  },
+  {
+    "name": "Audiobooks",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Audiobooks.png",
+    "sha256": "2cd6f1bea03ccca13d68b790f43ad9f9e2676bfd18e7702a68fcb781e61a6c66"
+  },
+  {
+    "name": "Backups",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Backups.png",
+    "sha256": "962ff1e19661a5bdbd19882429b8a7aa7f19a8af68e0e11708c2df40649def35"
+  },
+  {
+    "name": "Banking and Investments",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Banking and Investments.png",
+    "sha256": "378484178c6dddd1af064a82a8633620dc6c5e9b832ab774100b8c0b05871757"
+  },
+  {
+    "name": "BeatSaver",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/BeatSaver.png",
+    "sha256": "c2af4b093625168db59542711aecef1758fedc7d8b29606885634cb6bfc96af0"
+  },
+  {
+    "name": "Benign Monster Press",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Benign Monster Press.png",
+    "sha256": "bb26b80bb70a420d1871a7e41b1bb92c30cf18dbf23e2ea2a357ab5bcb19ffa0"
+  },
+  {
+    "name": "Books",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Books.png",
+    "sha256": "f5100797b4d1d8b771c3790f6ac26cf21939f3cbbb01ccc3a644304617f0d2e5"
+  },
+  {
+    "name": "C3PO",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/C3PO.png",
+    "sha256": "73cd30e95fc2fce9e2aacaa5bba4ac0b6d9f84a12e1f04be78658f6ac3548d87"
+  },
+  {
+    "name": "CV",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/CV.png",
+    "sha256": "ccbaae95c5700025519a44baf05cb05edc844f6b6c2d9e9a8f934100d6be4037"
+  },
+  {
+    "name": "Comics",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Comics.png",
+    "sha256": "1d72b3680aacafcfa015d40837eadb73c50097837c63e2aae8d263edabb32785"
+  },
+  {
+    "name": "Contacts Backups",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Contacts Backups.png",
+    "sha256": "aa3992d489d3342635db27cd0052c72ae28cd87c6076a88c75eb180bf3c24602"
+  },
+  {
+    "name": "Cross-Institution Verification",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Cross-Institution Verification.png",
+    "sha256": "b9aa2fa9be3b5690e858ca06702748fa89749b61df45242efa6e61abe89e9509"
+  },
+  {
+    "name": "Decals",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Decals.png",
+    "sha256": "24e3bb6a221aa167cdd1d29d0d081b08bea127840906e85d233dd1fe94ead7c1"
+  },
+  {
+    "name": "Desktop",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Desktop.png",
+    "sha256": "ebb79461bee1e7ffd9ad0b945f423347c8514a6ff951e249422cf6a1bc185c8d"
+  },
+  {
+    "name": "Documents",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Documents.png",
+    "sha256": "5c195ecbb2b4770990909bcc8bda1880dcd33015c250b725482b0b2de33cfa52"
+  },
+  {
+    "name": "Downloads",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Downloads.png",
+    "sha256": "19a606c31c3db3150a29aa86b5c79e67a2151bc639f9b571f844594d35ce2cfc"
+  },
+  {
+    "name": "Drama",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Drama.png",
+    "sha256": "0d6fc9c94bdcb178a58c7dd20adc74a0019d3c84e74d97ddd1b180d813010e20"
+  },
+  {
+    "name": "Education and Degree Verification",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Education and Degree Verification.png",
+    "sha256": "771abb20bba213d8e61909e4f3db7974e4fe5687e6b2c71d3b4461ace4113c8e"
+  },
+  {
+    "name": "Family and Legal Records",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Family and Legal Records.png",
+    "sha256": "0cc5b946969323f1aa40aec17b9f5f41be996c9fec58adf0acb8b38d2806dfc5"
+  },
+  {
+    "name": "Favorite Screenshots",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Favorite Screenshots.png",
+    "sha256": "d7238a5747ad7c00a38b1dfb414a149cc4ad869c02ecf2cb22b1e34f80aa6cfa"
+  },
+  {
+    "name": "Film Projects",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Film Projects.png",
+    "sha256": "ab457f6a5fe52c1830411e6c6e21ddb4fcc45c716c55a84f55b94e326ec30c2d"
+  },
+  {
+    "name": "Fonts",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Fonts.png",
+    "sha256": "e594465241c7fc6b34553a82077759d11a50b1dfbd99dc19780281d0aad67a17"
+  },
+  {
+    "name": "Graphic Designs",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Graphic Designs.png",
+    "sha256": "70c62591d8d3839487ca5fceeae8fdc3f00ff54a7759571052a8bda4fba3fe8e"
+  },
+  {
+    "name": "Home",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Home.png",
+    "sha256": "76b281d647493d70f6410df38ec55081ac87252f3b911f739fa4e00d4dad4862"
+  },
+  {
+    "name": "Housing and Property",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Housing and Property.png",
+    "sha256": "f088048e43f65f2480c3030bcfcaad37631bfd23206808ffa80cd3ee3d8ae093"
+  },
+  {
+    "name": "Identity and Immigration",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Identity and Immigration.png",
+    "sha256": "18406215ffc59801e2f392794997cd3456303bea759e7b47acf4f3d575316e01"
+  },
+  {
+    "name": "Iranian Securities",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Iranian Securities.png",
+    "sha256": "35fc4019f9e5d12c33824938751685c9b3f01a78e110a60b5ef1343f53e0d71e"
+  },
+  {
+    "name": "Local Models",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Local Models.png",
+    "sha256": "fbd3927141fd604c60a8ba452769c3ecb419f50b5db26e61bf408ec7e57aec6f"
+  },
+  {
+    "name": "Medical and Veterinary",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Medical and Veterinary.png",
+    "sha256": "b4ee171dea34e2cc5f4b8fa8424b09ae64c350d529b28cc7acbc7e6ac1dd5275"
+  },
+  {
+    "name": "Medical",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Medical.png",
+    "sha256": "4f5962b5de72d7e9746861c8a7db258827f504803d2070e2cd922604006f81c3"
+  },
+  {
+    "name": "Movie Treatments",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Movie Treatments.png",
+    "sha256": "42dc8f6f2b236e056cc4bba57394a02c84c32daabc8554c5b947bc3d73fbf87a"
+  },
+  {
+    "name": "Movies",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Movies.png",
+    "sha256": "8acf540f9f2e13031f951dd4ff10ec46c7f4682fde7b7c7cdfd103034c758857"
+  },
+  {
+    "name": "Music",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Music.png",
+    "sha256": "1e3650eb32021f4bdedec1e5773a0643c695c2d22ad8b75c34ca350396a0a68d"
+  },
+  {
+    "name": "Novels and Long Fiction",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Novels and Long Fiction.png",
+    "sha256": "d7190f983f097491ab98cea742e7e2e2bfe79f92f80e50fd3480e00893b47c12"
+  },
+  {
+    "name": "Obsidian Crystal Notebook",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Obsidian Crystal Notebook.png",
+    "sha256": "5401e11ec234ec80fa220dedcf2079af718ed5ac1dcf26ace1303d9b15e3496b"
+  },
+  {
+    "name": "Obsidian Notes",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Obsidian Notes.png",
+    "sha256": "16614c9c05a9012085d0f81e37f01ee584a2b6060f7ac812b82c51ae94b075d0"
+  },
+  {
+    "name": "Periodicals",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Periodicals.png",
+    "sha256": "79533641b8c5cba5fc28aa33e740ea2268a9b57ebf51fbe069cd29867b2ebe58"
+  },
+  {
+    "name": "Photos",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Photos.png",
+    "sha256": "d9e54af058c7c1d1c408cacea0ec0add1c7fd2a7370eef7b3e3e2a758ae02969"
+  },
+  {
+    "name": "Plans and Design",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Plans and Design.png",
+    "sha256": "be1eb712f5ab5904dffbe23114a353b44723e14f1f5e190128a965877b0b01ee"
+  },
+  {
+    "name": "Poetry Drafts",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Poetry Drafts.png",
+    "sha256": "68ff9af90857f82480e81895d7076e9d1589c6dd3f0931f6f85db0e4e1ebfbff"
+  },
+  {
+    "name": "Poetry by Poets",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Poetry by Poets.png",
+    "sha256": "7eda1d67c01eada7f2461e6534e5e166717083bcfafbecdbb74f246f79680d6f"
+  },
+  {
+    "name": "Posters",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Posters.png",
+    "sha256": "8d17c99106787e36d20589e2597f0b61685915a977625399f32b270292f262d4"
+  },
+  {
+    "name": "Projects",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Projects.png",
+    "sha256": "3ca344bef5fcc0f5f6003f7fe23011b1b8bd567213a3a985ae760879a65e3f7f"
+  },
+  {
+    "name": "Publishing",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Publishing.png",
+    "sha256": "e07a22e3c311baedabd79c6cd85522550513568d851c4876605696c5ce104f54"
+  },
+  {
+    "name": "Purchases and Transactions",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Purchases and Transactions.png",
+    "sha256": "6c2a84d7ff97ce6b680b0b65e17b35ec3a15bdce51ccd7e4978ce651483b5b18"
+  },
+  {
+    "name": "Read Next",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Read Next.png",
+    "sha256": "eaf8beae2d15d435261b734f7a0fb9929c8cd6be33b294f5fb3a1575c87ef583"
+  },
+  {
+    "name": "Receipts",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Receipts.png",
+    "sha256": "15ccd6d9356931cb6eec171bc96bce26ae7bfe132727c97a22d0a508773945d6"
+  },
+  {
+    "name": "Rentals",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Rentals.png",
+    "sha256": "e7ce3158a02d4c7e3128ee1c9dc59c32b1ac1401a8ea42dc72efe2ba7c9395af"
+  },
+  {
+    "name": "Research",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Research.png",
+    "sha256": "86ccfc5314169539c3f2c117777203db17a769f7983893b9720d8df4c04d2658"
+  },
+  {
+    "name": "Scans",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Scans.png",
+    "sha256": "a717c58d72d4b81a1f7d3f55ec5c6e96504e9ab77c8e56b98b7ab1775e54d42e"
+  },
+  {
+    "name": "Scratch",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Scratch.png",
+    "sha256": "8276ed86e25eb75791e46e53d511028b6a5f059c0950d25009f152c8adb366c0"
+  },
+  {
+    "name": "Screenshots",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Screenshots.png",
+    "sha256": "1007e6820bcd67eeeca6795975c7201417ef6450fc3ce1a3e24a5106ab88f0c3"
+  },
+  {
+    "name": "Shared",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Shared.png",
+    "sha256": "0e413c26039a4e6a6e65b5ad357be827124a8abbb9a35f8d338b66307ffd336a"
+  },
+  {
+    "name": "Short Fiction",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Short Fiction.png",
+    "sha256": "ffe004b1141956d579241c9b30956878fe2e9d6944b2e9401b5b6eb7d70fad0a"
+  },
+  {
+    "name": "Shortcuts",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Shortcuts.png",
+    "sha256": "8c0fb940602ed4458b5769a52b811feba8b7c11449c69c5bc0a670fb93e7b767"
+  },
+  {
+    "name": "Solar Investment",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Solar Investment.png",
+    "sha256": "0491e29a9a9a9514be9b3cdaf067c61c51da954ce8db853345529607dfb97359"
+  },
+  {
+    "name": "Sticker Packs",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Sticker Packs.png",
+    "sha256": "05cf93043dc9411c97f92978652d903ee6083b4fc81408161b3b7d309409e1fd"
+  },
+  {
+    "name": "Submissions",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Submissions.png",
+    "sha256": "67e98b51a5ead3d634fe2f3a1275b79a7836081b9205e6d30fbd2d60535546be"
+  },
+  {
+    "name": "Syllabuses",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Syllabuses.png",
+    "sha256": "9f00dbb20af387dcab57a95421fde2548d79df926cb15b847111ce6e23586dfd"
+  },
+  {
+    "name": "TV Projects",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/TV Projects.png",
+    "sha256": "7c3bebf1f720715d57f01f69944d73c5def7da57e25312561377b786474aabd1"
+  },
+  {
+    "name": "Tajrobeh Magazine",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Tajrobeh Magazine.png",
+    "sha256": "0597a7367d6def1a06b5f58b6049b6f87520cc5845becde9aed23ca1012f9ba0"
+  },
+  {
+    "name": "Taxes",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Taxes.png",
+    "sha256": "a7cd95791063ab2be6bd7e3c8b1619b9e2eefc448ad15310b58ac42e07843a70"
+  },
+  {
+    "name": "To Tend To",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/To Tend To.png",
+    "sha256": "90ca65053e20733b22f2b619bad77d01ad3098d71170edc9ffd9a2dc48d4b5a3"
+  },
+  {
+    "name": "Tools",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Tools.png",
+    "sha256": "ac1f62e84c013e55c80ab2c0417487c6557aedbc513c522fc872da1202c93ca6"
+  },
+  {
+    "name": "Translation",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Translation.png",
+    "sha256": "f384e7cb7041195e5bcb42da016b3da56c024c07e7833b47f30c35bb0ec46866"
+  },
+  {
+    "name": "Veterinary",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Veterinary.png",
+    "sha256": "eefcf0918df134823b82ff6bc1e4580067184ce4b07f0c70dbaef3272c54bc59"
+  },
+  {
+    "name": "Wallpapers",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Wallpapers.png",
+    "sha256": "0877f48754891f460d7c3624047a39209ba67bad6c130a26be894e1a6bc353e0"
+  },
+  {
+    "name": "Web Archives and Collections",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Web Archives and Collections.png",
+    "sha256": "c64270a109525fe70327c1215e20f8774d14da99ac885f7b65bcc7a9154365af"
+  },
+  {
+    "name": "Writing",
+    "edition": "Color Edition",
+    "category": "Legacy",
+    "path": "PNG/Color Edition/Writing.png",
+    "sha256": "14f27f8e385325fec9c927db40053db96a15294aea404ea6b149e28a4b480978"
+  },
+  {
+    "name": "Split Keyboard",
+    "edition": "Square Edition",
+    "category": "Input",
+    "path": "PNG/Square Edition/Input/Split Keyboard.png",
+    "sha256": "5fa6c1bb4b3910c98af1bc127508ddbba26e8e67dd7bfd90ff0140ee5e5522bc"
+  },
+  {
+    "name": "Graphite Stylus",
+    "edition": "Square Edition",
+    "category": "Input",
+    "path": "PNG/Square Edition/Input/Graphite Stylus.png",
+    "sha256": "57d3f59d52e416a1e7b7c939d0f45f97037dbe9a8ee45412cbcb38c63c4985ce"
+  },
+  {
+    "name": "Macro Pad",
+    "edition": "Square Edition",
+    "category": "Input",
+    "path": "PNG/Square Edition/Input/Macro Pad.png",
+    "sha256": "754d5e2fddc4a7747287ffcaf57d210daa840f82fb0f4d3034e24beaf12c9f5d"
+  },
+  {
+    "name": "Scroll Mouse",
+    "edition": "Square Edition",
+    "category": "Input",
+    "path": "PNG/Square Edition/Input/Scroll Mouse.png",
+    "sha256": "ac9b98af28439d657676ed29ecea5798c1adc5d470279c0dab0036a8d64e37da"
+  },
+  {
+    "name": "Pen Tablet",
+    "edition": "Square Edition",
+    "category": "Input",
+    "path": "PNG/Square Edition/Input/Pen Tablet.png",
+    "sha256": "9e060e8a1e7b13a03981c663192291ff429dcec420881d839621b51d20d77fdc"
+  },
+  {
+    "name": "USB Hub",
+    "edition": "Square Edition",
+    "category": "Adapters",
+    "path": "PNG/Square Edition/Adapters/USB Hub.png",
+    "sha256": "5ca0b367f54ba536ca51e60dd7b6c03b15591d4f1000864460df844cf0cd73d8"
+  },
+  {
+    "name": "SD Reader",
+    "edition": "Square Edition",
+    "category": "Adapters",
+    "path": "PNG/Square Edition/Adapters/SD Reader.png",
+    "sha256": "6fa778a3b35993857f2a059fa0940e5f99bf35dfb36d6c1e8aaf4d8c082843ba"
+  },
+  {
+    "name": "Display Adapter",
+    "edition": "Square Edition",
+    "category": "Adapters",
+    "path": "PNG/Square Edition/Adapters/Display Adapter.png",
+    "sha256": "d90b8da62c6d8704e4764acbee12260aea697ec9c105158108a96b73f001a641"
+  },
+  {
+    "name": "Ethernet Coupler",
+    "edition": "Square Edition",
+    "category": "Adapters",
+    "path": "PNG/Square Edition/Adapters/Ethernet Coupler.png",
+    "sha256": "e7e35c4f2b82cd73ac009f76a84ed1af27ceb5ba4e8ea1b30d7c2d433b610c1f"
+  },
+  {
+    "name": "Thunderbolt Cable",
+    "edition": "Square Edition",
+    "category": "Adapters",
+    "path": "PNG/Square Edition/Adapters/Thunderbolt Cable.png",
+    "sha256": "b58d4b21b57bdaafbd6a7f454669f0e95a7f4cb27507144ea7bce674af9787b2"
+  },
+  {
+    "name": "Zip Disk",
+    "edition": "Square Edition",
+    "category": "Storage",
+    "path": "PNG/Square Edition/Storage/Zip Disk.png",
+    "sha256": "f0c34331103710b6f8709c1200a803b20e8699025a01d97d736456fa984b4448"
+  },
+  {
+    "name": "Optical Disc",
+    "edition": "Square Edition",
+    "category": "Storage",
+    "path": "PNG/Square Edition/Storage/Optical Disc.png",
+    "sha256": "7bf1ab5f06acf7537ec1fddb3c6af368516db6f7e053a326dfe6d28af80106ca"
+  },
+  {
+    "name": "Bare SATA Drive",
+    "edition": "Square Edition",
+    "category": "Storage",
+    "path": "PNG/Square Edition/Storage/Bare SATA Drive.png",
+    "sha256": "06d4f8b4770dada93c719c3038d4fdae914893cda60cd6bbf60af4a2f7032e15"
+  },
+  {
+    "name": "Tape Backup",
+    "edition": "Square Edition",
+    "category": "Storage",
+    "path": "PNG/Square Edition/Storage/Tape Backup.png",
+    "sha256": "f6b403a482c7401ca4784f3d2857049682ad7efa22541d963c3f37780bd85da4"
+  },
+  {
+    "name": "Turntable Drive",
+    "edition": "Square Edition",
+    "category": "Storage",
+    "path": "PNG/Square Edition/Storage/Turntable Drive.png",
+    "sha256": "8eec44e826575f0936139807c0b6d326e8353b85764a7aa1f3da2e1b02abc88c"
+  },
+  {
+    "name": "Wi-Fi Router",
+    "edition": "Square Edition",
+    "category": "Network",
+    "path": "PNG/Square Edition/Network/Wi-Fi Router.png",
+    "sha256": "58ae63bf8eba85875f9109712cf9810677fb9ccdd68eedcafe92e7986dbc2122"
+  },
+  {
+    "name": "Pocket Hotspot",
+    "edition": "Square Edition",
+    "category": "Network",
+    "path": "PNG/Square Edition/Network/Pocket Hotspot.png",
+    "sha256": "f8463e4e0c79395c2e005839b9252d2b74395c039f0fd1b492f4c9ac8425728d"
+  },
+  {
+    "name": "Network Switch",
+    "edition": "Square Edition",
+    "category": "Network",
+    "path": "PNG/Square Edition/Network/Network Switch.png",
+    "sha256": "c42b22d1f2288070ddcd323dcb3a5b409e9047bfdf2ea6a01fc126905c964280"
+  },
+  {
+    "name": "Mesh Node",
+    "edition": "Square Edition",
+    "category": "Network",
+    "path": "PNG/Square Edition/Network/Mesh Node.png",
+    "sha256": "a9838e8e094be1772e78d069455c4ff377e8f821f4b01d5708d43cf5da1c6567"
+  },
+  {
+    "name": "Ethernet Tester",
+    "edition": "Square Edition",
+    "category": "Network",
+    "path": "PNG/Square Edition/Network/Ethernet Tester.png",
+    "sha256": "3ae4ce66bb28d682d85377ab3ec26524b17f52770b8e4d991e1ed1e6b1b0d653"
+  },
+  {
+    "name": "Headphones",
+    "edition": "Square Edition",
+    "category": "Audio",
+    "path": "PNG/Square Edition/Audio/Headphones.png",
+    "sha256": "9ea7cf526d9b8d8645fa563d4f1bd7357c939bb4dc37d65c95dc20a7a1fe94d4"
+  },
+  {
+    "name": "Desk Microphone",
+    "edition": "Square Edition",
+    "category": "Audio",
+    "path": "PNG/Square Edition/Audio/Desk Microphone.png",
+    "sha256": "d674cc0aabf1c28d6ef45bbb0bbd23b29fecf56a55eb4e42023efc994715c416"
+  },
+  {
+    "name": "Desktop Speakers",
+    "edition": "Square Edition",
+    "category": "Audio",
+    "path": "PNG/Square Edition/Audio/Desktop Speakers.png",
+    "sha256": "44dbc028715bff03581ab381b6b01c04d5a586e1b6e8d8a3f38400702e7776e8"
+  },
+  {
+    "name": "Audio Interface",
+    "edition": "Square Edition",
+    "category": "Audio",
+    "path": "PNG/Square Edition/Audio/Audio Interface.png",
+    "sha256": "067a85f85344a9001110a33f600fd1153d86afb359aec2655409a3bd6d0b771a"
+  },
+  {
+    "name": "Mini Recorder",
+    "edition": "Square Edition",
+    "category": "Audio",
+    "path": "PNG/Square Edition/Audio/Mini Recorder.png",
+    "sha256": "bd536cb949fa21ac9824672c40dde3492d475e41c79356663d9b43c9751c7ad0"
+  },
+  {
+    "name": "Webcam",
+    "edition": "Square Edition",
+    "category": "Imaging",
+    "path": "PNG/Square Edition/Imaging/Webcam.png",
+    "sha256": "abcf67e7ee76f666616b29b0bc4f0cb56e09b015124b3a638105fa9529d4688d"
+  },
+  {
+    "name": "Film Scanner",
+    "edition": "Square Edition",
+    "category": "Imaging",
+    "path": "PNG/Square Edition/Imaging/Film Scanner.png",
+    "sha256": "4f77ffa7a7989839dfd816733b3533a4b40502d4c858697eb1ec1d89e1ba7ec1"
+  },
+  {
+    "name": "Flatbed Scanner",
+    "edition": "Square Edition",
+    "category": "Imaging",
+    "path": "PNG/Square Edition/Imaging/Flatbed Scanner.png",
+    "sha256": "555b46439ba61ed5e9a759db2e0085578adb52986940fbe7e30ca0bb27de22d9"
+  },
+  {
+    "name": "Compact Camera",
+    "edition": "Square Edition",
+    "category": "Imaging",
+    "path": "PNG/Square Edition/Imaging/Compact Camera.png",
+    "sha256": "936ec3c746f431eb571334e8f5d1f64eb962f6903387ed4fb7fa4170ff21bc60"
+  },
+  {
+    "name": "Power Strip",
+    "edition": "Square Edition",
+    "category": "Power",
+    "path": "PNG/Square Edition/Power/Power Strip.png",
+    "sha256": "b88cbdac9ff7f78c4d00d47ee22fbbc3a9b0f412d76880d955f6931e239dfc84"
+  },
+  {
+    "name": "Mechanical Timer",
+    "edition": "Square Edition",
+    "category": "Power",
+    "path": "PNG/Square Edition/Power/Mechanical Timer.png",
+    "sha256": "6b0ed35aa90ffed6943706378da57f216f1b3a8ab2f0e5d9fee1c1038f14390f"
+  },
+  {
+    "name": "Portable Battery",
+    "edition": "Square Edition",
+    "category": "Power",
+    "path": "PNG/Square Edition/Power/Portable Battery.png",
+    "sha256": "f4f6caa50239a0065b79edf5216ce8cdf8cd2619ccc1a0816e459a8713282166"
+  },
+  {
+    "name": "Power Brick",
+    "edition": "Square Edition",
+    "category": "Power",
+    "path": "PNG/Square Edition/Power/Power Brick.png",
+    "sha256": "3b5e481e3decaf2a3e2ef3333b4ab0ffd09d994e17e305fec8928e60b74b9dce"
+  },
+  {
+    "name": "Cable Spool",
+    "edition": "Square Edition",
+    "category": "Power",
+    "path": "PNG/Square Edition/Power/Cable Spool.png",
+    "sha256": "cbdbf8db0201c2dbb8e3dc45a88a66b714e4e648bf229de3f35d8d1bb637a49b"
+  },
+  {
+    "name": "Label Maker",
+    "edition": "Square Edition",
+    "category": "Desk",
+    "path": "PNG/Square Edition/Desk/Label Maker.png",
+    "sha256": "03f5b8214eec22360d2742d882f547330fb9b8d7fedeb3abc8e497bcf91707dd"
+  },
+  {
+    "name": "Thermal Printer",
+    "edition": "Square Edition",
+    "category": "Desk",
+    "path": "PNG/Square Edition/Desk/Thermal Printer.png",
+    "sha256": "d3e6f71158618c3c9bc31be0f413fa8948908c5df7701ee56f0f7aed3d75992b"
+  },
+  {
+    "name": "Desk Fan",
+    "edition": "Square Edition",
+    "category": "Desk",
+    "path": "PNG/Square Edition/Desk/Desk Fan.png",
+    "sha256": "5f0be0d592db8d006751de468268bedae3010ab62b7d0b782219fcc7c50f0ef6"
+  },
+  {
+    "name": "USB Lamp",
+    "edition": "Square Edition",
+    "category": "Desk",
+    "path": "PNG/Square Edition/Desk/USB Lamp.png",
+    "sha256": "c8ccc4ad8e663fda6abea0aaacce7ae228af967181e200991bb6cdad605171fb"
+  },
+  {
+    "name": "Dust Blower",
+    "edition": "Square Edition",
+    "category": "Desk",
+    "path": "PNG/Square Edition/Desk/Dust Blower.png",
+    "sha256": "f72efd474ac99d7e95335b3bdc1e86788eb87c4f512447c464bfefc586a0bddd"
+  },
+  {
+    "name": "Portable Terminal",
+    "edition": "Square Edition",
+    "category": "Machines and Desk",
+    "path": "PNG/Square Edition/Machines and Desk/Portable Terminal.png",
+    "sha256": "c50d97943923a0e8a453b2a281121e4130a95983a0595080ddff4c45caba45d8"
+  },
+  {
+    "name": "Mini Computer",
+    "edition": "Square Edition",
+    "category": "Machines and Desk",
+    "path": "PNG/Square Edition/Machines and Desk/Mini Computer.png",
+    "sha256": "2f15b5b39e1d38e256074ef619a0d007e7c1a53450ce6a73e1f4011c4b78cd7d"
+  },
+  {
+    "name": "Server Drawer",
+    "edition": "Square Edition",
+    "category": "Machines and Desk",
+    "path": "PNG/Square Edition/Machines and Desk/Server Drawer.png",
+    "sha256": "80bcfec967cd5e26ab2ae8eaf38f74238c2c7f04b7e0f37af50286744b28bef9"
+  },
+  {
+    "name": "Docking Stand",
+    "edition": "Square Edition",
+    "category": "Machines and Desk",
+    "path": "PNG/Square Edition/Machines and Desk/Docking Stand.png",
+    "sha256": "101274353450c11db484f11073edcd4c65e5bb3d405224a51a272409efd96778"
+  },
+  {
+    "name": "Download Tray",
+    "edition": "Square Edition",
+    "category": "Machines and Desk",
+    "path": "PNG/Square Edition/Machines and Desk/Download Tray.png",
+    "sha256": "8ed804e5eeb7263fe4d31664192f53bad4a3c66862cd8e0668e346f8a2055961"
+  },
+  {
+    "name": "Trash",
+    "edition": "Square Edition",
+    "category": "Machines and Desk",
+    "path": "PNG/Square Edition/Machines and Desk/Trash.png",
+    "sha256": "e71535c79bfdc7f274263f56b1adaae64106607d360554c7c9f6d229e82dfdbb"
+  },
+  {
+    "name": "Clipboard",
+    "edition": "Square Edition",
+    "category": "Paper and Banking",
+    "path": "PNG/Square Edition/Paper and Banking/Clipboard.png",
+    "sha256": "555bf80665ffcf4bf75870b677cb8e07efe845de086a3fa4b9034df3a55fe5a2"
+  },
+  {
+    "name": "Archive Box",
+    "edition": "Square Edition",
+    "category": "Paper and Banking",
+    "path": "PNG/Square Edition/Paper and Banking/Archive Box.png",
+    "sha256": "4ad16bd131a8845fd2d5f151b50eb3ff0dceba5e557a97eaeec2056f8efc136a"
+  },
+  {
+    "name": "Help Manual",
+    "edition": "Square Edition",
+    "category": "Paper and Banking",
+    "path": "PNG/Square Edition/Paper and Banking/Help Manual.png",
+    "sha256": "239d8833201518294579bfe6c257b1e95ded7c9341672958488a133e653e3a3c"
+  },
+  {
+    "name": "Night Deposit",
+    "edition": "Square Edition",
+    "category": "Paper and Banking",
+    "path": "PNG/Square Edition/Paper and Banking/Night Deposit.png",
+    "sha256": "e30f4c9eada2857fb74eca666458c779d3c461c77f2b0b6198dbb7de115cfa45"
+  },
+  {
+    "name": "Floppy Disk",
+    "edition": "Square Edition",
+    "category": "Signature",
+    "path": "PNG/Square Edition/Signature/Floppy Disk.png",
+    "sha256": "e09245b800119a765b06cfae0b544d8a95d5c585f78b1307d70db4a26cbcb8d5"
+  },
+  {
+    "name": "Trackball",
+    "edition": "Square Edition",
+    "category": "Signature",
+    "path": "PNG/Square Edition/Signature/Trackball.png",
+    "sha256": "025334e5364153dd59ae875f1710f2c9d4891673264e11e360a9a06ffd7fe8a5"
+  },
+  {
+    "name": "CRT Monitor",
+    "edition": "Square Edition",
+    "category": "Signature",
+    "path": "PNG/Square Edition/Signature/CRT Monitor.png",
+    "sha256": "b42e825155a448eef029eff73e9070553c096072d7260014878991303aa63741"
+  },
+  {
+    "name": "Field SSD",
+    "edition": "Square Edition",
+    "category": "Signature",
+    "path": "PNG/Square Edition/Signature/Field SSD.png",
+    "sha256": "3bfb52e48d94127e3e9054033ec9fc091b271919641e0b0dc7f78305899a8bef"
+  }
+]
