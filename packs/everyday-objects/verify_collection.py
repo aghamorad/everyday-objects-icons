@@ -10,7 +10,7 @@ items = json.loads((root / "manifest.json").read_text())
 actual = {x.relative_to(root).as_posix() for x in (root / "PNG").rglob("*.png")}
 paths = [x["path"] for x in items]
 assert len(paths) == len(set(paths)) and set(paths) == actual, "PNG paths disagree with manifest"
-expected = {"Original": 76, "Color Edition": 76, "Square Edition": 53}
+expected = {'Original': 75, 'Color Edition': 1, 'Square Edition': 53, 'Distinctive Finishes': 12, 'Workshop Objects': 50, 'Complete Redraws': 17, 'Full Redraws': 54, 'Useful Objects': 50}
 found, seen = Counter(), {}
 for row in items:
     relative = Path(row["path"])
@@ -26,4 +26,4 @@ for row in items:
     seen[digest] = relative
     found[edition] += 1
 assert dict(found) == expected, found
-print("Verified 205 distinct PNG files: 76 Original, 76 Color Edition, 53 Square Edition.")
+print(f"Verified {len(items)} distinct PNG files: " + ", ".join(f"{n} {name}" for name, n in expected.items()) + ".")

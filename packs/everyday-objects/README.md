@@ -1,18 +1,14 @@
 # Everyday Objects
 
-**205 images in one collection:** 76 originals, their 76 Color Edition variants, and 53 icons in the Square Edition.
+**312 transparent PNG icons in one collection.** A square is usually the object's own case, cover, or working face. The new editions replace lookalike recolors with different objects and materials, while keeping the approved purple Obsidian crystal notebook.
 
-![Square Edition: drive faces, trackball, CRT, and work tools](Square%20Edition%20Preview.jpg)
+- [Useful Objects](PNG/Useful%20Objects/): 50 new subjects, from a SIM tray and a film lightbox to a pulse oximeter. [Preview](Useful%20Objects%20at%2092%20px-light.png)
+- [Full Redraws](PNG/Full%20Redraws/): 54 new takes on familiar subjects, including a VU meter for Music and a mail slot for Downloads. [Preview](Full%20Redraws%20at%2092%20px-dark.png)
+- [Workshop Objects](PNG/Workshop%20Objects/): 50 objects from the desk, print shop, editing room and workbench. [Preview](Workshop%20Objects%20at%2096%20px-dark.png)
+- [Complete Redraws](PNG/Complete%20Redraws/) and [Distinctive Finishes](PNG/Distinctive%20Finishes/): earlier full redraws and alternate physical finishes.
+- [Square Edition](PNG/Square%20Edition/): real working faces and chassis. [Preview](Square%20Edition%20Preview.jpg)
+- [Originals](PNG/Original/) and the [approved Obsidian icon](PNG/Color%20Edition/Obsidian%20Crystal%20Notebook.png): selected earlier assets. [macOS ICNS](macOS/) includes the original-design equivalents, not a second set of PNGs.
 
-- [Square Edition](PNG/Square%20Edition/): 53 straight-on icons. The shell, cover, or working face forms the square.
-- [Color Edition](PNG/Color%20Edition/): 76 more colorful versions of the originals.
-- [Original PNGs](PNG/Original/) and [macOS ICNS](macOS/): 76 designs from the original release. The Obsidian notebooks have not changed.
-- Square Edition at Dock scale: [light](Square%20Edition%20at%2044%20px%20-%20Light.png) · [dark](Square%20Edition%20at%2044%20px%20-%20Dark.png).
+**Download:** use [Code → Download ZIP](https://github.com/aghamorad/everyday-objects-icons/archive/refs/heads/main.zip), then open `packs/everyday-objects/PNG`. For IconJar, drag those PNGs into a set. No source drafts or retired recolor edition are part of the current pack.
 
-This is the single maintained Everyday Objects collection. The 205 PNGs are distinct by both file bytes and decoded artwork. Original and Color Edition intentionally share subjects but differ in color. An original design’s ICNS is an alternate install format, not a second design. The Square Edition supersedes the earlier floating-object studies.
-
-Each PNG has a transparent background. Use the [manifest](manifest.json) to find a design by name or edition. To download all three at once, choose **Code → Download ZIP** from the repository's front page.
-
-The earlier separate packs remain available in [the previous revision](https://github.com/aghamorad/everyday-objects-icons/tree/594af30210fc59fa844fc2284651ed5d7f1f48e7). Mac Pixel Icons and Media Cutouts remain separate.
-
-To check a local copy, open this folder in Terminal and run **python3 verify_collection.py**. It checks paths, edition counts, square dimensions, checksums and byte-identical duplicates.
+The [manifest](manifest.json) lists each PNG with its edition and checksum. Run `python3 verify_collection.py` from this folder to check counts, paths, dimensions and hashes.

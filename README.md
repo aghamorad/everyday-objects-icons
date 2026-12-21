@@ -1,12 +1,12 @@
 # Morad’s Icon Collection
 
-**Three collections. 268 icons and color variants.** Everyday Objects brings the original, Color and Square editions into one folder.
+**Three collections. 375 icons.** Everyday Objects is a single 312-icon pack, with full redraws instead of palette-only duplicates.
 
-![Square Edition samples from Everyday Objects](packs/everyday-objects/Square%20Edition%20Preview.jpg)
+![New Everyday Objects icons](packs/everyday-objects/Useful%20Objects%20at%2092%20px-light.png)
 
 | Collection | What’s in it | Preview | Download |
 | --- | --- | --- | --- |
-| **Everyday Objects** | 205 icons and variants in three editions. Transparent PNG; original macOS ICNS also included. | [Browse all three editions](packs/everyday-objects/) | [Download repository ZIP](https://github.com/aghamorad/everyday-objects-icons/archive/refs/heads/main.zip) |
+| **Everyday Objects** | 312 transparent PNG icons, including folder redraws and 50 new subjects. Original-design macOS ICNS also included. | [Browse the consolidated pack](packs/everyday-objects/) | [Download repository ZIP](https://github.com/aghamorad/everyday-objects-icons/archive/refs/heads/main.zip) |
 | **Mac Pixel Icons** | 59 folders, app badges, and drives on a 32-pixel grid. Clean stair-step edges and no smoothing. SVG, PNG, and IconJar. | [Labeled gallery](previews/mac-pixel.png) · [Browse files](packs/mac-pixel/) | [Pack ZIP](https://github.com/aghamorad/everyday-objects-icons/releases/download/icon-collection-v1/Mac-Pixel-Icons.zip) |
 | **Media Cutouts** | Four high-contrast cut-paper icons for Books, Audiobooks, Movies and TV, and Photos. Transparent PNG. | [Gallery](previews/media-cutouts.jpg) · [Browse files](packs/media-cutouts/) | [PNG ZIP](https://github.com/aghamorad/everyday-objects-icons/releases/download/icon-collection-v1/Media-Cutouts.zip) |
 
